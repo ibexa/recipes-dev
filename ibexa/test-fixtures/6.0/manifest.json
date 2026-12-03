@@ -41,6 +41,33 @@
             "target": "imports:",
             "content": "  - { resource: packages/test_fixtures/commerce.yaml }",
             "requires": "ibexa/commerce"
+        },
+        {
+            "file": "config/services.yaml",
+            "content": "imports:",
+            "position": "top",
+            "requires": "ibexa/cohesivo"
+        },
+        {
+            "file": "config/services.yaml",
+            "position": "after_target",
+            "target": "imports:",
+            "content": "  - { resource: packages/test_fixtures/headless.yaml }",
+            "requires": "ibexa/cohesivo"
+        },
+        {
+            "file": "config/services.yaml",
+            "position": "after_target",
+            "target": "imports:",
+            "content": "  - { resource: packages/test_fixtures/experience.yaml }",
+            "requires": "ibexa/cohesivo"
+        },
+        {
+            "file": "config/services.yaml",
+            "position": "after_target",
+            "target": "imports:",
+            "content": "  - { resource: packages/test_fixtures/commerce.yaml }",
+            "requires": "ibexa/cohesivo-commerce-sdk"
         }
     ]
 }
