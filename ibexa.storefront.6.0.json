@@ -2,10 +2,26 @@
     "manifests": {
         "ibexa/storefront": {
             "manifest": {
-                "bundles": []
+                "bundles": {
+                    "Ibexa\\Bundle\\Storefront\\IbexaStorefrontBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
             },
-            "files": [],
-            "ref": "575fa895eb28f9d0b7e65e02ba9e3bcb16782094"
+            "files": {
+                "config/routes/ibexa_storefront.yaml": {
+                    "contents": [
+                        "ibexa.storefront:",
+                        "    resource: '@IbexaStorefrontBundle/Resources/config/routing.yaml'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "d700c18806c9283d7bbf03c81afb91a71bca85d0"
         }
     }
 }

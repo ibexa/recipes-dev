@@ -2,10 +2,14 @@
     "manifests": {
         "ibexa/corporate-account-commerce-bridge": {
             "manifest": {
-                "bundles": []
+                "bundles": {
+                    "Ibexa\\Bundle\\CorporateAccountCommerceBridge\\IbexaCorporateAccountCommerceBridgeBundle": [
+                        "all"
+                    ]
+                }
             },
             "files": [],
-            "ref": "575fa895eb28f9d0b7e65e02ba9e3bcb16782094"
+            "ref": "20f55ab2e72ea2861d43ec8f897fe6fcf87d303f"
         }
     }
 }

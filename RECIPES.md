@@ -66,6 +66,7 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/cdp](https://packagist.org/packages/ibexa/cdp) | [6.0](../../../tree/main/ibexa/cdp/6.0) | `cdp`, `ibexa-cdp`, `ibexacdp` |
 | [ibexa/checkout](https://packagist.org/packages/ibexa/checkout) | [6.0](../../../tree/main/ibexa/checkout/6.0) |  |
 | [ibexa/cohesivo](https://packagist.org/packages/ibexa/cohesivo) | [6.0](../../../tree/main/ibexa/cohesivo/6.0) | `cohesivo`, `ibexa-cohesivo`, `ibexacohesivo` |
+| [ibexa/cohesivo-commerce-sdk](https://packagist.org/packages/ibexa/cohesivo-commerce-sdk) | [6.0](../../../tree/main/ibexa/cohesivo-commerce-sdk/6.0) | `cohesivo-commerce-sdk`, `cohesivocommercesdk`, `ibexa-cohesivo-commerce-sdk`, `ibexacohesivocommercesdk` |
 | [ibexa/collaboration](https://packagist.org/packages/ibexa/collaboration) | [6.0](../../../tree/main/ibexa/collaboration/6.0) |  |
 | [ibexa/commerce](https://packagist.org/packages/ibexa/commerce) | [6.0](../../../tree/main/ibexa/commerce/6.0) | `cms-commerce`, `cmscommerce`, `commerce`, `dxp-commerce`, `dxpcommerce`, `ibexa-commerce`, `ibexacommerce` |
 | [ibexa/commerce-admin-ui](https://packagist.org/packages/ibexa/commerce-admin-ui) | [6.0](../../../tree/main/ibexa/commerce-admin-ui/6.0) |  |
@@ -175,3 +176,4 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/version-comparison](https://packagist.org/packages/ibexa/version-comparison) | [6.0](../../../tree/main/ibexa/version-comparison/6.0) |  |
 | [ibexa/webhooks](https://packagist.org/packages/ibexa/webhooks) | [6.0](../../../tree/main/ibexa/webhooks/6.0) |  |
 | [ibexa/workflow](https://packagist.org/packages/ibexa/workflow) | [6.0](../../../tree/main/ibexa/workflow/6.0) |  |
+| [payum/payum-bundle](https://packagist.org/packages/payum/payum-bundle) | [2.4](../../../tree/main/payum/payum-bundle/2.4) |  |
