@@ -57,6 +57,7 @@
     },
     "recipes": {
         "api-platform/core": [
+            "4.0",
             "4.2"
         ],
         "ezsystems/behatbundle": [
