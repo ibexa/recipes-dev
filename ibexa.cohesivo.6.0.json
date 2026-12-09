@@ -467,6 +467,7 @@
                         "",
                         "    &__actions {",
                         "        display: flex;",
+                        "        flex-wrap: wrap;",
                         "        gap: 12px;",
                         "    }",
                         "",
@@ -1689,6 +1690,7 @@
                         "                    <a href=\"{{ doc_url }}\" class=\"ibexa-welcome-btn ibexa-welcome-btn--secondary\">",
                         "                        {{ 'ibexa_platform_welcome_page.hero.open_documentation'|trans|desc('Open documentation') }}",
                         "                    </a>",
+                        "                    {{ ibexa_twig_component_group('welcome-page-hero-actions') }}",
                         "                </div>",
                         "            </div>",
                         "        </div>",
@@ -2022,7 +2024,7 @@
                     "executable": false
                 }
             },
-            "ref": "61417b3ba5a39ea1e4829f9b25151dea1750632e"
+            "ref": "b1111ecb90f094b14fa4aff30dbae5e88fa2f9dd"
         }
     }
 }

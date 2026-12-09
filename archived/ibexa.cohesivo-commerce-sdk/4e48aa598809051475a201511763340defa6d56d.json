@@ -1,0 +1,143 @@
+{
+    "manifests": {
+        "ibexa/cohesivo-commerce-sdk": {
+            "manifest": {
+                "bundles": [],
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/",
+                    "templates/": "templates/",
+                    "translations/": "translations/"
+                },
+                "post-install-output": [
+                    "<fg=#7742D5>                                                                                              </>",
+                    "<fg=#7742D5>                       ____         _                   _                                     </>",
+                    "<fg=#7742D5>                      / ___|  ___  | |__    ___   ___  (_)__   __  ___                        </>",
+                    "<fg=#7742D5>                     | |     / _ \\ | '_ \\  / _ \\ / __| | |\\ \\ / / / _ \\                       </>",
+                    "<fg=#7742D5>                     | |___ | (_) || | | ||  __/ \\__ \\ | | \\ V / | (_) |                      </>",
+                    "<fg=#7742D5>                      \\____| \\___/ |_| |_| \\___| |___/ |_|  \\_/   \\___/                       </>",
+                    "<fg=#7742D5>                                                                                              </>",
+                    "<fg=#7742D5>       ____                                                          ____   ____   _  __      </>",
+                    "<fg=#7742D5>      / ___|  ___   _ __ ___   _ __ ___    ___  _ __   ___   ___    / ___| |  _ \\ | |/ /      </>",
+                    "<fg=#7742D5>     | |     / _ \\ | '_ ` _ \\ | '_ ` _ \\  / _ \\| '__| / __| / _ \\   \\___ \\ | | | || ' /       </>",
+                    "<fg=#7742D5>     | |___ | (_) || | | | | || | | | | ||  __/| |   | (__ |  __/    ___) || |_| || . \\       </>",
+                    "<fg=#7742D5>      \\____| \\___/ |_| |_| |_||_| |_| |_| \\___||_|    \\___| \\___|   |____/ |____/ |_|\\_\\      </>",
+                    "<fg=#7742D5>                                                                                              </>",
+                    "",
+                    "<fg=red>Thank you for installing Cohesivo Commerce SDK!</>",
+                    "To finish the installation process:",
+                    "    1. Configure the database connection via <comment>DATABASE_URL</> in your <comment>.env</> file.",
+                    "    2. Run the following commands:",
+                    "       >  <comment>php bin/console ibexa:install</>",
+                    "       >  <comment>php bin/console ibexa:graphql:generate-schema</>",
+                    "       >  <comment>composer run post-update-cmd</>",
+                    "",
+                    "Refer to https://doc.ibexa.co/en/6.0/getting_started/install_cohesivo/ for a detailed installation and configuration guide.",
+                    "<info>To get started working with Cohesivo, see First steps: https://doc.ibexa.co/en/6.0/getting_started/first_steps/.",
+                    "For more in-depth information visit the Documentation center: https://developers.ibexa.co/documentation-hub.",
+                    "Check out the Ibexa Blog (https://www.ibexa.co/blog) to get updates and insights on working with Cohesivo.</>"
+                ]
+            },
+            "files": {
+                "config/packages/ibexa_cohesivo_commerce_sdk.yaml": {
+                    "contents": [
+                        "ibexa:",
+                        "    repositories:",
+                        "        default:",
+                        "            product_catalog:",
+                        "                regions:",
+                        "                    default: ~",
+                        "",
+                        "    siteaccess:",
+                        "        list: [import]",
+                        "        groups:",
+                        "            site_group: [import]",
+                        "            storefront_group: [site]",
+                        "",
+                        "    system:",
+                        "        default:",
+                        "            user_content_type_identifier: ['customer', 'member']",
+                        "",
+                        "        site:",
+                        "            user_content_type_identifier: ['customer']",
+                        "            user_registration:",
+                        "                user_type_identifier: 'customer'",
+                        "                group_remote_id: ibexa_customer_group",
+                        "",
+                        "        admin_group:",
+                        "            user_content_type_identifier: ['customer', 'member']",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/packages/ibexa_cohesivo_commerce_sdk_welcome_page.yaml": {
+                    "contents": [
+                        "# You can safely delete this file to remove the \"Go to storefront\" button from the welcome page",
+                        "ibexa_twig_components:",
+                        "    welcome-page-hero-actions:",
+                        "        storefront_button:",
+                        "            type: template",
+                        "            arguments:",
+                        "                template: '@ibexadesign/welcome_page/storefront_button.html.twig'",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/packages/ibexa_storefront.yaml": {
+                    "contents": [
+                        "ibexa:",
+                        "    system:",
+                        "        storefront_group:",
+                        "            product_catalog:",
+                        "                currencies:",
+                        "                    - EUR",
+                        "                regions:",
+                        "                    - default",
+                        "            storefront:",
+                        "                name: Ibexa",
+                        "                logo: 'bundles/ibexaadminui/img/ibexa-logo.svg'",
+                        "                product_list_filters:",
+                        "                    - product_type",
+                        "                    - product_availability",
+                        "                    - product_custom_price",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "templates/themes/standard/welcome_page/storefront_button.html.twig": {
+                    "contents": [
+                        "{% trans_default_domain 'ibexa_cohesivo_commerce_sdk' %}",
+                        "",
+                        "<a href=\"{{ ibexa_url(ibexa_get_product_catalog_root()) }}\" class=\"ibexa-welcome-btn ibexa-welcome-btn--secondary\">",
+                        "    {{ 'ibexa_cohesivo_commerce_sdk.welcome_page.go_to_storefront'|trans|desc('Go to storefront') }}",
+                        "</a>",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "translations/ibexa_cohesivo_commerce_sdk.en.xlf": {
+                    "contents": [
+                        "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+                        "<xliff xmlns=\"urn:oasis:names:tc:xliff:document:1.2\" xmlns:jms=\"urn:jms:translation\" version=\"1.2\">",
+                        "  <file source-language=\"en\" target-language=\"en\" datatype=\"plaintext\" original=\"not.available\">",
+                        "    <header>",
+                        "      <tool tool-id=\"JMSTranslationBundle\" tool-name=\"JMSTranslationBundle\" tool-version=\"1.1.0-DEV\"/>",
+                        "      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as \"form.label.firstname\", then the developer has not provided a default message.</note>",
+                        "    </header>",
+                        "    <body>",
+                        "      <trans-unit id=\"727e59fb2291b3be4b30210f66d24430c953441d\" resname=\"ibexa_cohesivo_commerce_sdk.welcome_page.go_to_storefront\">",
+                        "        <source>Go to storefront</source>",
+                        "        <target state=\"new\">Go to storefront</target>",
+                        "        <note>key: ibexa_cohesivo_commerce_sdk.welcome_page.go_to_storefront</note>",
+                        "      </trans-unit>",
+                        "    </body>",
+                        "  </file>",
+                        "</xliff>",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "4e48aa598809051475a201511763340defa6d56d"
+        }
+    }
+}
