@@ -2,6 +2,8 @@
     "aliases": ["cohesivo-commerce-sdk", "ibexa-cohesivo-commerce-sdk"],
     "bundles": {},
     "copy-from-recipe": {
-        "config/": "%CONFIG_DIR%/"
+        "config/": "%CONFIG_DIR%/",
+        "templates/": "templates/",
+        "translations/": "translations/"
     }
 }

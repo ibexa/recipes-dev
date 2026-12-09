@@ -1,0 +1,7 @@
+# You can safely delete this file to remove the "Go to storefront" button from the welcome page
+ibexa_twig_components:
+    welcome-page-hero-actions:
+        storefront_button:
+            type: template
+            arguments:
+                template: '@ibexadesign/welcome_page/storefront_button.html.twig'
