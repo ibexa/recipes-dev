@@ -8,7 +8,7 @@ ibexa:
                     - default
             storefront:
                 name: Cohesivo
-                logo: 'bundles/ibexaadminui/img/cohesivo-logo.svg'
+                logo: 'bundles/ibexastorefront/img/cohesivo-logo.svg'
                 product_list_filters:
                     - product_type
                     - product_availability
