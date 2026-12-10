@@ -2534,6 +2534,7 @@
                         "                        template: \"@ibexadesign/full/welcome_page.html.twig\"",
                         "                        match:",
                         "                            Id\\Location: 2",
+                        "                            Identifier\\ContentType: landing_page",
                         "                        params:",
                         "                            project_dir: '%kernel.project_dir%'",
                         ""
@@ -4004,7 +4005,7 @@
                     "executable": false
                 }
             },
-            "ref": "b23b2d1c208e9c915a39fac0c7444bf7429cde24"
+            "ref": "3ada1a9279bc965b1d5b6028455f01fb1c6dea83"
         }
     }
 }
