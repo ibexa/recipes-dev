@@ -8,5 +8,6 @@ ibexa:
                         template: "@ibexadesign/full/welcome_page.html.twig"
                         match:
                             Id\Location: 2
+                            Identifier\ContentType: landing_page
                         params:
                             project_dir: '%kernel.project_dir%'
