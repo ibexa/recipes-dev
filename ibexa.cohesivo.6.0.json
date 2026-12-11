@@ -1842,7 +1842,7 @@
                         "        {%- endif -%}",
                         "    {% endblock %}",
                         "",
-                        "    <meta name=\"generator\" content=\"Ibexa DXP\"/>",
+                        "    <meta name=\"generator\" content=\"Cohesivo\"/>",
                         "</head>",
                         "<body>",
                         "{% block content %}{% endblock %}",
@@ -2025,7 +2025,7 @@
                     "executable": false
                 }
             },
-            "ref": "c423292e0936ef434f886be07ef75168ab3266fd"
+            "ref": "da4cd8a0ed3e290f6833e2c2d409e384d37d0e34"
         }
     }
 }
