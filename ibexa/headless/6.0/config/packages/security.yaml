@@ -184,6 +184,9 @@ security:
             entry_point: form_login
             logout:
                 path: logout
+            switch_user:
+                role: IBEXA_USER_IMPERSONATE
+                target_route: ibexa.dashboard
 
         main:
             # activate different ways to authenticate
