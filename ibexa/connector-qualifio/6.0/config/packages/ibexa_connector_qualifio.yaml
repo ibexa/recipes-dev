@@ -1,4 +1,4 @@
-## Use following example to set up Ibexa Engage
+## Use following example to set up the Qualifio connector
 # ibexa_connector_qualifio:
 #    client_id: 1234
 #    channel: 'd882c3f1-1b05-48c8-bc1d-c11a45e2c23a'
