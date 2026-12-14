@@ -2582,7 +2582,7 @@
                         "        #        - 'Ibexa\\Cdp\\Security\\CdpRequestAuthenticator'",
                         "        #    stateless: true",
                         "",
-                        "        # Uncomment the rules below to enable JSON Web Token (JWT) creation for REST and JWT authentication for GraphQL; REST bearer validation is `jwt: ~` on the ibexa_rest firewall below",
+                        "        # Uncomment the rules below to enable JSON Web Token (JWT) creation for REST (ibexa_jwt_rest for the v2 endpoint /api/ibexa/v2/user/token/jwt, ibexa_rest_token for the v3 endpoint /api/ibexa/auth/token) and JWT authentication for GraphQL; REST bearer validation is `jwt: ~` on the ibexa_rest firewall below",
                         "        #ibexa_jwt_rest:",
                         "        #    request_matcher: Ibexa\\Rest\\Security\\JWTTokenCreationRESTRequestMatcher",
                         "        #    user_checker: Ibexa\\Core\\MVC\\Symfony\\Security\\UserChecker",
@@ -2594,6 +2594,16 @@
                         "        #        password_path: JWTInput.password",
                         "        #        success_handler: lexik_jwt_authentication.handler.authentication_success",
                         "        #        failure_handler: lexik_jwt_authentication.handler.authentication_failure",
+                        "",
+                        "        #ibexa_rest_token:",
+                        "        #    pattern: ^/api/ibexa/auth/token$",
+                        "        #    stateless: true",
+                        "        #    provider: ibexa",
+                        "        #    user_checker: Ibexa\\Core\\MVC\\Symfony\\Security\\UserChecker",
+                        "        #    json_login:",
+                        "        #        check_path: /api/ibexa/auth/token",
+                        "        #        success_handler: lexik_jwt_authentication.handler.authentication_success",
+                        "        #        failure_handler: ibexa.api_platform.security.authentication_failure_handler.invalid_credentials",
                         "",
                         "        #ibexa_jwt_graphql:",
                         "        #    request_matcher: Ibexa\\GraphQL\\Security\\NonAdminGraphQLRequestMatcher",
@@ -2648,7 +2658,7 @@
                         "            #            issuers: ['%env(OIDC_ISSUER)%']",
                         "            #            claim: '%env(OIDC_USER_CLAIM)%'",
                         "            #    token_extractors: header",
-                        "            # JSON Web Tokens created through the ibexa_jwt_rest firewall above; enable the authorization_header token extractor in config/packages/lexik_jwt_authentication.yaml first, it is disabled by default:",
+                        "            # JSON Web Tokens created through the ibexa_jwt_rest and ibexa_rest_token firewalls above; enable the authorization_header token extractor in config/packages/lexik_jwt_authentication.yaml first, it is disabled by default:",
                         "            #jwt: ~",
                         "            # Tokens issued by the product acting as an OAuth2 Server (ibexa/oauth2-server, see oauth2_token above):",
                         "            #oauth2: true",
@@ -3786,7 +3796,7 @@
                     "executable": false
                 }
             },
-            "ref": "328b152730762795abbfd45f00b65177d1958da1"
+            "ref": "8e10cac2200e86eb41515ec4547caa860337d7b9"
         }
     }
 }
