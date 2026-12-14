@@ -14,7 +14,7 @@
             "files": {
                 "config/packages/ibexa_connector_qualifio.yaml": {
                     "contents": [
-                        "## Use following example to set up Ibexa Engage",
+                        "## Use following example to set up the Qualifio connector",
                         "# ibexa_connector_qualifio:",
                         "#    client_id: 1234",
                         "#    channel: 'd882c3f1-1b05-48c8-bc1d-c11a45e2c23a'",
@@ -81,7 +81,7 @@
                     "executable": false
                 }
             },
-            "ref": "3bd90ab947998997ecc9bdc191a4b7f9ebb64b74"
+            "ref": "a69ce30400397efb34e8e3a052f528c38d9b58d3"
         }
     }
 }
