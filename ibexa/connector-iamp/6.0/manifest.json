@@ -1,0 +1,16 @@
+{
+  "aliases": ["ibexa-connector-iamp", "iamp"],
+  "bundles": {
+    "Ibexa\\Bundle\\ConnectorIamp\\IbexaConnectorIampBundle": ["all"]
+  },
+  "env": {
+    "#1": "Connection to the Ibexa Agentic Marketing Platform (IAMP), shared by every IAMP feature",
+    "IAMP_API_BASE_URL": "",
+    "IAMP_USERNAME": "",
+    "IAMP_PASSWORD": "",
+    "IAMP_DEFAULT_AGENT_ID": "0"
+  },
+  "copy-from-recipe": {
+    "config/": "%CONFIG_DIR%/"
+  }
+}

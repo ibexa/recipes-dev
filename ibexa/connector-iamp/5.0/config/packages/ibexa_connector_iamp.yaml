@@ -1,0 +1,13 @@
+## Connection to the Ibexa Agentic Marketing Platform (IAMP), shared by every IAMP feature
+## (AI Assistant, IAMP AI Actions). Fill in the IAMP_* variables in .env.local, or replace
+## the placeholders below with literal values.
+##
+## Note the int: processor on default_agent_id: without it the identifier arrives as a string
+## and the configuration is rejected.
+##
+## Left empty, every IAMP feature stays disabled.
+ibexa_connector_iamp:
+    base_url: '%env(IAMP_API_BASE_URL)%'
+    username: '%env(IAMP_USERNAME)%'
+    password: '%env(IAMP_PASSWORD)%'
+    default_agent_id: '%env(int:IAMP_DEFAULT_AGENT_ID)%'
