@@ -1,7 +1,7 @@
-# API Platform is configured by Ibexa DXP packages. On DXP 6.0 ibexa/api-platform prepends the whole profile
-# (formats, error formats, pagination, cache headers, documentation, the stateless default); on DXP 5.0
+# API Platform is configured by Ibexa DXP / Cohesivo packages. On Cohesivo 6.0 ibexa/api-platform prepends the whole profile
+# (formats, error formats, pagination, cache headers, documentation, the stateless default); on Ibexa DXP 5.0
 # ibexa/rest sets the documentation switches. Every key set here overrides that configuration one by one,
-# so keep this file to project-level keys only. On DXP 6.0 do not set "defaults.stateless": the back office
+# so keep this file to project-level keys only. On Cohesivo 6.0 do not set "defaults.stateless": the back office
 # and every session-authenticated REST call rely on the session, see https://github.com/ibexa/api-platform#readme.
 #
 # Keys a project typically overrides:

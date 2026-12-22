@@ -1,4 +1,4 @@
-  * API Platform is configured by Ibexa DXP:
+  * API Platform is configured by Ibexa DXP / Cohesivo:
     1. Browse the documentation at <info>/api/docs</info> (debug mode only);
-    2. On DXP 6.0 the v3 REST API of the installed packages is served under <info>/api/ibexa/</info>;
+    2. On Cohesivo 6.0 the v3 REST API of the installed packages is served under <info>/api/ibexa/</info>;
     3. Project-level overrides go to <info>config/packages/api_platform.yaml</info>, see the comments there.
