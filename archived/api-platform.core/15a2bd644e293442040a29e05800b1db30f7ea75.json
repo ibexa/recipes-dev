@@ -1,0 +1,54 @@
+{
+    "manifests": {
+        "api-platform/core": {
+            "manifest": {
+                "bundles": {
+                    "ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                },
+                "post-install-output": [
+                    "  * API Platform is configured by Ibexa DXP / Cohesivo:",
+                    "    1. Browse the documentation at <info>/api/docs</info> (debug mode only);",
+                    "    2. On Cohesivo 6.0 the v3 REST API of the installed packages is served under <info>/api/ibexa/</info>;",
+                    "    3. Project-level overrides go to <info>config/packages/api_platform.yaml</info>, see the comments there."
+                ]
+            },
+            "files": {
+                "config/packages/api_platform.yaml": {
+                    "contents": [
+                        "# API Platform is configured by Ibexa DXP / Cohesivo packages. On Cohesivo 6.0 ibexa/api-platform prepends the whole profile",
+                        "# (formats, error formats, pagination, cache headers, documentation, the stateless default); on Ibexa DXP 5.0",
+                        "# ibexa/rest sets the documentation switches. Every key set here overrides that configuration one by one,",
+                        "# so keep this file to project-level keys only. On Cohesivo 6.0 do not set \"defaults.stateless\": the back office",
+                        "# and every session-authenticated REST call rely on the session, see https://github.com/ibexa/api-platform#readme.",
+                        "#",
+                        "# Keys a project typically overrides:",
+                        "#",
+                        "# api_platform:",
+                        "#     title: 'My project API'",
+                        "#     version: '1.0.0'",
+                        "#     show_webby: false",
+                        "#     enable_swagger_ui: false",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/api_platform.yaml": {
+                    "contents": [
+                        "api_platform:",
+                        "    resource: .",
+                        "    type: api_platform",
+                        "    prefix: /api",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "15a2bd644e293442040a29e05800b1db30f7ea75"
+        }
+    }
+}
