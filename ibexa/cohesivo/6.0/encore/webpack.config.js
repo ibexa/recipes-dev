@@ -6,6 +6,7 @@ const customConfigsPaths = require('./var/encore/ibexa.webpack.custom.config.js'
 
 const customConfigs = getWebpackConfigs(Encore, customConfigsPaths);
 const isReactBlockPathCreated = fs.existsSync('./assets/page-builder/react/blocks');
+const isStimulusInstalled = fs.existsSync('./assets/controllers.json');
 
 Encore.reset();
 Encore
@@ -30,6 +31,10 @@ Encore
 Encore.addEntry('welcome-page-css', [
     path.resolve(__dirname, './assets/scss/welcome-page.scss'),
 ]);
+
+if (isStimulusInstalled) {
+    Encore.enableStimulusBridge('./assets/controllers.json');
+}
 
 if (isReactBlockPathCreated) {
     // React Blocks javascript
